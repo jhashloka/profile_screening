@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python compiled bytecode
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite Database
+database/screening.db
+
+# Local configuration and API secrets
+.env
+.env.*
+
+# Candidate resumes (ignore files but preserve the folder structure)
+data/resumes/*
+!data/resumes/.gitkeep
+
+# System and OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / scratch / helper files
+diff.md
+description.readme
+*.log
